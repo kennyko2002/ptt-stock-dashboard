@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-04T08:02:01",
+  "generated_at": "2026-12-05T08:03:13",
   "today": {
-    "date": "2026/12/03",
-    "display_note": "（今日無資料，顯示最近有完整資料的日期 2026/12/03，1486 則）",
-    "comment_count": 1486,
-    "valid_comment_count": 1486,
-    "emotion_index": 45.83,
-    "extreme_score": 0.0417,
+    "date": "2026/12/04",
+    "display_note": "（今日無資料，顯示最近有完整資料的日期 2026/12/04，1488 則）",
+    "comment_count": 1488,
+    "valid_comment_count": 1488,
+    "emotion_index": 41.76,
+    "extreme_score": 0.0636,
     "metrics": {
       "fomo": {
         "label": "FOMO 害怕錯過",
-        "mean": 0.0967,
-        "weighted": 0.0983,
-        "percentile": 36.7
+        "mean": 0.0903,
+        "weighted": 0.0927,
+        "percentile": 16.7
       },
       "fear": {
         "label": "恐慌",
-        "mean": 0.1824,
-        "weighted": 0.1818,
-        "percentile": 13.3
+        "mean": 0.2162,
+        "weighted": 0.2199,
+        "percentile": 93.3
       },
       "greed": {
         "label": "貪婪",
-        "mean": 0.1301,
-        "weighted": 0.128,
-        "percentile": 40.0
+        "mean": 0.1139,
+        "weighted": 0.1107,
+        "percentile": 0.0
       },
       "despair": {
         "label": "絕望",
-        "mean": 0.1342,
-        "weighted": 0.1279,
-        "percentile": 50.0
+        "mean": 0.1529,
+        "weighted": 0.1483,
+        "percentile": 93.3
       },
       "bullish": {
         "label": "看多",
-        "mean": 0.1976,
-        "weighted": 0.2014,
-        "percentile": 30.0
+        "mean": 0.1824,
+        "weighted": 0.1864,
+        "percentile": 6.7
       },
       "bearish": {
         "label": "看空",
-        "mean": 0.2854,
-        "weighted": 0.2898,
-        "percentile": 6.7
+        "mean": 0.3364,
+        "weighted": 0.344,
+        "percentile": 93.3
       },
       "sarcasm": {
         "label": "反串/諷刺",
-        "mean": 0.2019,
-        "weighted": 0.1983,
-        "percentile": 80.0
+        "mean": 0.179,
+        "weighted": 0.1757,
+        "percentile": 23.3
       }
     },
-    "percentile_note": "（百分位：基於過去 130 天歷史）"
+    "percentile_note": "（百分位：基於過去 131 天歷史）"
   },
   "history": [
     {
@@ -1743,6 +1743,19 @@
       "sarcasm": 0.1983,
       "comment_count": 1486,
       "taiex_close": 42043.09
+    },
+    {
+      "date": "2026/12/04",
+      "emotion_index": 41.76,
+      "fomo": 0.0927,
+      "fear": 0.2199,
+      "greed": 0.1107,
+      "despair": 0.1483,
+      "bullish": 0.1864,
+      "bearish": 0.344,
+      "sarcasm": 0.1757,
+      "comment_count": 1488,
+      "taiex_close": 40963.46
     }
   ]
 }
